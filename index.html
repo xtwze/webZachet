@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">                    <!-- Кодировка документа (русский язык) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Адаптивность: страница будет правильно масштабироваться на телефонах и планшетах -->
+
+    <title>Блог | Курсовой проект</title>     <!-- Заголовок вкладки в браузере -->
+
+    <link rel="stylesheet" href="style.css">  <!-- Подключаем файл со стилями -->
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <h1>Блог</h1>                         <!-- Главный заголовок страницы -->
+    </header>
+
+    <main class="container">                  <!-- Основное содержимое страницы -->
+
+        <!-- Секция со списком активных записей -->
+        <section class="posts-section">
+            <h2>Записи</h2>
+            <div id="posts-container" class="posts"></div> 
+            <!-- Сюда JavaScript будет вставлять карточки постов -->
+        </section>
+
+        <!-- Боковая панель с формой создания новой записи -->
+        <aside class="create-section">
+            <h2>Создать запись</h2>
+            <form id="create-form">           <!-- Форма отправки данных -->
+                <label>Автор</label>
+                <input type="text" id="author" required>     <!-- required = обязательно для заполнения -->
+
+                <label>Заголовок</label>
+                <input type="text" id="title" required>
+
+                <label>Категория</label>
+                <input type="text" id="category" required>
+
+                <label>Содержание</label>
+                <textarea id="content" rows="6" required></textarea>
+
+                <button type="submit" class="btn-create">Создать</button>
+            </form>
+        </aside>
+
+        <!-- Секция архива -->
+        <section class="archive-section">
+            <h2>Архив</h2>
+            <ul id="archive-list" class="archive-list"></ul>
+            <!-- Сюда будут добавляться заголовки архивированных записей -->
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>         <!-- Подключаем JavaScript в конце body (лучшая практика) -->
+</body>
+</html>
